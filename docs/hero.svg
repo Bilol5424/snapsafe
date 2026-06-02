@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1c23"/>
+      <stop offset="1" stop-color="#121319"/>
+    </linearGradient>
+  </defs>
+
+  <!-- window -->
+  <rect x="8" y="8" width="764" height="454" rx="14" fill="url(#bg)" stroke="#2b2e38" stroke-width="1"/>
+  <!-- title bar -->
+  <rect x="8" y="8" width="764" height="40" rx="14" fill="#22242c"/>
+  <rect x="8" y="34" width="764" height="14" fill="#22242c"/>
+  <circle cx="34" cy="28" r="6" fill="#ec6a5e"/>
+  <circle cx="56" cy="28" r="6" fill="#f4bf4f"/>
+  <circle cx="78" cy="28" r="6" fill="#61c554"/>
+  <text x="390" y="33" fill="#7d818c" font-size="13" text-anchor="middle">snapsafe — verified backups</text>
+
+  <g font-size="15.5" xml:space="preserve">
+    <!-- backup command -->
+    <text x="28" y="86"><tspan fill="#5f6470">$</tspan> <tspan fill="#e7e9ee">snapsafe backup ~/Documents --repo /backups/docs</tspan></text>
+    <text x="28" y="112"><tspan fill="#56b6c2">→</tspan> <tspan fill="#9aa0ac">Backing up </tspan><tspan fill="#e7e9ee">~/Documents</tspan><tspan fill="#5f6470"> · repo /backups/docs</tspan></text>
+    <text x="28" y="138"><tspan fill="#61c554">✓</tspan> <tspan fill="#9aa0ac">Snapshot </tspan><tspan fill="#56b6c2">20260602T1127Z</tspan><tspan fill="#5f6470"> · </tspan><tspan fill="#e7e9ee">1,284 files (3.2 GB)</tspan></text>
+    <text x="28" y="162"><tspan fill="#61c554">  stored</tspan><tspan fill="#9aa0ac"> 0 new (0 B) </tspan><tspan fill="#5f6470">· deduped 1,284 unchanged</tspan></text>
+
+    <!-- verify command -->
+    <text x="28" y="212"><tspan fill="#5f6470">$</tspan> <tspan fill="#e7e9ee">snapsafe verify --repo /backups/docs --deep</tspan></text>
+    <text x="28" y="238"><tspan fill="#56b6c2">→</tspan> <tspan fill="#9aa0ac">Verifying </tspan><tspan fill="#e7e9ee">/backups/docs</tspan><tspan fill="#5f6470"> (deep restore)</tspan></text>
+    <text x="28" y="270"><tspan fill="#61c554">✓</tspan> <tspan fill="#9aa0ac">Store integrity </tspan><tspan fill="#5f6470">· </tspan><tspan fill="#e7e9ee">1,284 blobs intact</tspan></text>
+    <text x="28" y="296"><tspan fill="#61c554">✓</tspan> <tspan fill="#56b6c2">20260602T1127Z</tspan><tspan fill="#5f6470"> · 1,284 files · </tspan><tspan fill="#9aa0ac">restored &amp; matched</tspan></text>
+
+    <!-- verdict -->
+    <text x="28" y="346" font-size="16.5"><tspan fill="#61c554" font-weight="bold">✓ This backup is restorable.</tspan></text>
+  </g>
+
+  <!-- footnote -->
+  <line x1="28" y1="386" x2="752" y2="386" stroke="#2b2e38"/>
+  <text x="28" y="414" font-size="13" fill="#7d818c">Incremental · deduplicated · content-addressed — and it proves it can come back.</text>
+  <text x="28" y="436" font-size="13" fill="#5f6470">A backup you've never restored is a guess, not a backup.</text>
+</svg>
